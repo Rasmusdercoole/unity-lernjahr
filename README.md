@@ -1,7 +1,7 @@
 # 🎮 Unity-Lernjahr 2027 – Heptanoic
 
 **Ziel:** Bis Ende 2027 baue ich allein Spiele in Unity, verstehe jede Zeile Code und habe 6–8 fertige Spiele auf itch.io.
-**Lehrer:** Claude · **Start:** Montag, 04.01.2027
+**Lehrer:** Claude · **Start:** 29.11.2026 · Dezember = Einstiegsphase neben Amazon · ab 04.01.2027 Vollgas
 
 ---
 
